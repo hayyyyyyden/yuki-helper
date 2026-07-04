@@ -1,0 +1,13 @@
+# build output
+dist/
+.build/
+
+# signing material — never commit
+*.p8
+*.p12
+*.provisionprofile
+*.mobileprovision
+*.cer
+
+# macOS
+.DS_Store
